@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetworkChat.UI", "NetworkChat\NetworkChat.UI.csproj", "{ABB9888C-5ED3-441D-93E2-DC57BA9B28D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetworkChat.Core", "NetworkChat.Core\NetworkChat.Core.csproj", "{2FA98CF4-FF74-477D-9665-7A59807011F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABB9888C-5ED3-441D-93E2-DC57BA9B28D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABB9888C-5ED3-441D-93E2-DC57BA9B28D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABB9888C-5ED3-441D-93E2-DC57BA9B28D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABB9888C-5ED3-441D-93E2-DC57BA9B28D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FA98CF4-FF74-477D-9665-7A59807011F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FA98CF4-FF74-477D-9665-7A59807011F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FA98CF4-FF74-477D-9665-7A59807011F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FA98CF4-FF74-477D-9665-7A59807011F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76EC5838-E0C5-4450-BECD-4744EC87B329}
+	EndGlobalSection
+EndGlobal
